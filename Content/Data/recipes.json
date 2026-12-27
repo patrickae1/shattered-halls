@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "recipe_oil_flask",
+      "name": "Lantern Oil Flask",
+      "output_item": "oil_flask",
+      "output_count": 1,
+      "category": "Lighting",
+      "station_required": "none",
+      "skill_required": "survival",
+      "skill_level": 1,
+      "xp_reward": 20,
+      "ingredients": [
+        {"item_id": "wax", "count": 2},
+        {"item_id": "glass", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_bandage",
+      "name": "Linen Bandage",
+      "output_item": "bandage",
+      "output_count": 1,
+      "category": "Medical",
+      "station_required": "none",
+      "skill_required": "survival",
+      "skill_level": 1,
+      "xp_reward": 20,
+      "ingredients": [
+        {"item_id": "cloth", "count": 2},
+        {"item_id": "chemicals", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_timber_barricade",
+      "name": "Timber Barricade",
+      "output_item": "timber_barricade",
+      "output_count": 1,
+      "category": "Fortification",
+      "station_required": "none",
+      "skill_required": "carpentry",
+      "skill_level": 1,
+      "xp_reward": 35,
+      "ingredients": [
+        {"item_id": "wood", "count": 4},
+        {"item_id": "metal", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_workbench",
+      "name": "Carpentry Workbench",
+      "output_item": "workbench",
+      "output_count": 1,
+      "category": "Shelter",
+      "station_required": "none",
+      "skill_required": "carpentry",
+      "skill_level": 1,
+      "xp_reward": 45,
+      "ingredients": [
+        {"item_id": "wood", "count": 6},
+        {"item_id": "metal", "count": 2}
+      ]
+    },
+    {
+      "id": "recipe_shelter_bed",
+      "name": "Shelter Cot",
+      "output_item": "shelter_bed",
+      "output_count": 1,
+      "category": "Shelter",
+      "station_required": "none",
+      "skill_required": "carpentry",
+      "skill_level": 1,
+      "xp_reward": 40,
+      "ingredients": [
+        {"item_id": "wood", "count": 5},
+        {"item_id": "cloth", "count": 4},
+        {"item_id": "leather", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_storage_chest",
+      "name": "Oak Storage Chest",
+      "output_item": "storage_chest",
+      "output_count": 1,
+      "category": "Shelter",
+      "station_required": "none",
+      "skill_required": "carpentry",
+      "skill_level": 1,
+      "xp_reward": 30,
+      "ingredients": [
+        {"item_id": "wood", "count": 4},
+        {"item_id": "metal", "count": 2}
+      ]
+    },
+    {
+      "id": "recipe_cooking_station",
+      "name": "Camp Stove",
+      "output_item": "cooking_station",
+      "output_count": 1,
+      "category": "Shelter",
+      "station_required": "none",
+      "skill_required": "engineering",
+      "skill_level": 1,
+      "xp_reward": 35,
+      "ingredients": [
+        {"item_id": "metal", "count": 3},
+        {"item_id": "wax", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_calming_tea",
+      "name": "Chamomile Tonic",
+      "output_item": "calming_tea",
+      "output_count": 1,
+      "category": "Cooking",
+      "station_required": "cooking",
+      "skill_required": "cooking",
+      "skill_level": 1,
+      "xp_reward": 25,
+      "ingredients": [
+        {"item_id": "food", "count": 1},
+        {"item_id": "chemicals", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_cooked_ration",
+      "name": "Hot Broth Ration",
+      "output_item": "cooked_ration",
+      "output_count": 1,
+      "category": "Cooking",
+      "station_required": "cooking",
+      "skill_required": "cooking",
+      "skill_level": 1,
+      "xp_reward": 30,
+      "ingredients": [
+        {"item_id": "food", "count": 2}
+      ]
+    },
+    {
+      "id": "recipe_standing_lamp",
+      "name": "Brass Floor Lamp",
+      "output_item": "standing_lamp",
+      "output_count": 1,
+      "category": "Lighting",
+      "station_required": "workbench",
+      "skill_required": "engineering",
+      "skill_level": 1,
+      "xp_reward": 40,
+      "ingredients": [
+        {"item_id": "metal", "count": 2},
+        {"item_id": "glass", "count": 2},
+        {"item_id": "electrical", "count": 2}
+      ]
+    },
+    {
+      "id": "recipe_iron_crowbar",
+      "name": "Iron Crowbar",
+      "output_item": "iron_crowbar",
+      "output_count": 1,
+      "category": "Tools",
+      "station_required": "workbench",
+      "skill_required": "combat",
+      "skill_level": 1,
+      "xp_reward": 35,
+      "ingredients": [
+        {"item_id": "metal", "count": 4},
+        {"item_id": "leather", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_reinforced_barricade",
+      "name": "Reinforced Barricade",
+      "output_item": "reinforced_barricade",
+      "output_count": 1,
+      "category": "Fortification",
+      "station_required": "workbench",
+      "skill_required": "carpentry",
+      "skill_level": 2,
+      "xp_reward": 65,
+      "ingredients": [
+        {"item_id": "wood", "count": 5},
+        {"item_id": "metal", "count": 4}
+      ]
+    },
+    {
+      "id": "recipe_emf_detector",
+      "name": "EMF Resonator",
+      "output_item": "emf_detector",
+      "output_count": 1,
+      "category": "Detection",
+      "station_required": "workbench",
+      "skill_required": "engineering",
+      "skill_level": 1,
+      "xp_reward": 55,
+      "ingredients": [
+        {"item_id": "metal", "count": 2},
+        {"item_id": "electrical", "count": 3},
+        {"item_id": "glass", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_protective_ward",
+      "name": "Protective Ward",
+      "output_item": "protective_ward",
+      "output_count": 1,
+      "category": "Occult",
+      "station_required": "workbench",
+      "skill_required": "occult",
+      "skill_level": 1,
+      "xp_reward": 65,
+      "ingredients": [
+        {"item_id": "wax", "count": 3},
+        {"item_id": "ectoplasm", "count": 2},
+        {"item_id": "arcane_crystal", "count": 1}
+      ]
+    },
+    {
+      "id": "recipe_snare_trap",
+      "name": "Paranormal Snare",
+      "output_item": "snare_trap",
+      "output_count": 1,
+      "category": "Traps",
+      "station_required": "workbench",
+      "skill_required": "engineering",
+      "skill_level": 1,
+      "xp_reward": 50,
+      "ingredients": [
+        {"item_id": "metal", "count": 3},
+        {"item_id": "electrical", "count": 2},
+        {"item_id": "ectoplasm", "count": 1}
+      ]
+    }
+  ]
+}

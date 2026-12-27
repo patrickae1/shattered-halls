@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "biomes": [
+    {"id": "grand_hall", "name": "Grand Entrance Hall", "milestone_active": true, "shelter_capable": false, "shifts_at_night": false, "fog_density": 0.015, "ambient_tint": [0.22, 0.25, 0.34]},
+    {"id": "victorian_library", "name": "Victorian Library", "milestone_active": true, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.022, "ambient_tint": [0.26, 0.19, 0.18]},
+    {"id": "kitchen", "name": "Victorian Kitchen", "milestone_active": true, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.018, "ambient_tint": [0.24, 0.26, 0.22]},
+    {"id": "shelter_bedroom", "name": "Upstairs Shelter Bedroom", "milestone_active": true, "shelter_capable": true, "shifts_at_night": false, "fog_density": 0.008, "ambient_tint": [0.38, 0.28, 0.18]},
+    {"id": "basement", "name": "Frozen Stone Basement", "milestone_active": true, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.032, "ambient_tint": [0.16, 0.24, 0.34]},
+    {"id": "upper_hallway", "name": "Connecting Hallway & Staircase", "milestone_active": true, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.020, "ambient_tint": [0.20, 0.22, 0.30]},
+    {"id": "rotwood_conservatory", "name": "Rotwood Conservatory", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.035, "ambient_tint": [0.18, 0.32, 0.20]},
+    {"id": "ashen_parlor", "name": "Ashen Parlor", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.040, "ambient_tint": [0.38, 0.18, 0.12]},
+    {"id": "bleeding_library", "name": "Bleeding Library", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.030, "ambient_tint": [0.34, 0.12, 0.14]},
+    {"id": "frozen_cellar", "name": "Frozen Cellar", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.038, "ambient_tint": [0.18, 0.30, 0.42]},
+    {"id": "clockwork_attic", "name": "Clockwork Attic", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.025, "ambient_tint": [0.36, 0.28, 0.16]},
+    {"id": "marionette_theater", "name": "Marionette Theater", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.028, "ambient_tint": [0.30, 0.16, 0.22]},
+    {"id": "alchemist_lab", "name": "Alchemist's Laboratory", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.030, "ambient_tint": [0.18, 0.34, 0.28]},
+    {"id": "mirror_maze", "name": "Mirror Maze", "milestone_active": false, "shelter_capable": false, "shifts_at_night": true, "fog_density": 0.016, "ambient_tint": [0.28, 0.30, 0.36]}
+  ]
+}

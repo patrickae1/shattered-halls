@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "enemies": [
+    {
+      "id": "the_hollow",
+      "name": "The Hollow",
+      "milestone_active": true,
+      "behavior_summary": "Wanders lower floors and relentlessly investigates sound (sprinting, dismantling, slammed doors).",
+      "patrol_speed": 145.0,
+      "investigate_speed": 215.0,
+      "hunt_speed": 310.0,
+      "sight_radius": 700.0,
+      "hearing_radius": 1800.0,
+      "attack_damage": 22.0,
+      "barricade_damage": 28.0,
+      "sanity_aura_radius": 650.0,
+      "sanity_drain_per_sec": 3.5,
+      "ward_repel_radius": 360.0,
+      "weakness": "Silence, stealth crouching, barricades, and Protective Wards."
+    },
+    {
+      "id": "the_marionette",
+      "name": "The Marionette",
+      "milestone_active": true,
+      "behavior_summary": "Freezes completely while directly observed in the camera's sightline. Advances rapidly when you look away.",
+      "patrol_speed": 120.0,
+      "investigate_speed": 240.0,
+      "hunt_speed": 430.0,
+      "sight_radius": 1100.0,
+      "hearing_radius": 900.0,
+      "attack_damage": 28.0,
+      "barricade_damage": 20.0,
+      "sanity_aura_radius": 750.0,
+      "sanity_drain_per_sec": 4.2,
+      "ward_repel_radius": 380.0,
+      "weakness": "Maintaining eye contact, strong lighting, Paranormal Snare traps, and Protective Wards."
+    },
+    {
+      "id": "the_watcher",
+      "name": "The Watcher",
+      "milestone_active": false,
+      "behavior_summary": "Appears at a distance and vanishes when directly observed. Drains stability when lingering.",
+      "patrol_speed": 0.0, "investigate_speed": 0.0, "hunt_speed": 0.0,
+      "sight_radius": 2400.0, "hearing_radius": 0.0, "attack_damage": 0.0,
+      "barricade_damage": 0.0, "sanity_aura_radius": 1200.0, "sanity_drain_per_sec": 5.0,
+      "ward_repel_radius": 500.0, "weakness": "Direct observation and lamps."
+    },
+    {
+      "id": "the_mimic",
+      "name": "The Mimic",
+      "milestone_active": false,
+      "behavior_summary": "Disguises itself as ordinary household furniture until disturbed.",
+      "patrol_speed": 0.0, "investigate_speed": 180.0, "hunt_speed": 330.0,
+      "sight_radius": 450.0, "hearing_radius": 500.0, "attack_damage": 26.0,
+      "barricade_damage": 18.0, "sanity_aura_radius": 450.0, "sanity_drain_per_sec": 3.0,
+      "ward_repel_radius": 300.0, "weakness": "EMF Resonator inspection before dismantling."
+    },
+    {
+      "id": "the_weeping_woman",
+      "name": "The Weeping Woman",
+      "milestone_active": false,
+      "behavior_summary": "Uses sorrowful voices and distant cries to lure explorers into compromised rooms.",
+      "patrol_speed": 110.0, "investigate_speed": 160.0, "hunt_speed": 270.0,
+      "sight_radius": 800.0, "hearing_radius": 1200.0, "attack_damage": 20.0,
+      "barricade_damage": 15.0, "sanity_aura_radius": 950.0, "sanity_drain_per_sec": 6.0,
+      "ward_repel_radius": 420.0, "weakness": "Mental resilience and ignoring false echoes."
+    },
+    {
+      "id": "the_collector",
+      "name": "The Collector",
+      "milestone_active": false,
+      "behavior_summary": "Steals unsecured resources and retreats with them into hidden rooms.",
+      "patrol_speed": 170.0, "investigate_speed": 250.0, "hunt_speed": 340.0,
+      "sight_radius": 850.0, "hearing_radius": 1100.0, "attack_damage": 10.0,
+      "barricade_damage": 22.0, "sanity_aura_radius": 500.0, "sanity_drain_per_sec": 2.2,
+      "ward_repel_radius": 350.0, "weakness": "Secured Oak Storage Chests and snare traps."
+    },
+    {
+      "id": "the_shadow",
+      "name": "The Shadow",
+      "milestone_active": false,
+      "behavior_summary": "Travels effortlessly through unlit corners and recoils from sustained light.",
+      "patrol_speed": 160.0, "investigate_speed": 260.0, "hunt_speed": 380.0,
+      "sight_radius": 900.0, "hearing_radius": 800.0, "attack_damage": 24.0,
+      "barricade_damage": 30.0, "sanity_aura_radius": 850.0, "sanity_drain_per_sec": 4.8,
+      "ward_repel_radius": 450.0, "weakness": "Standing lamps, lantern oil, and dynamo flashlight."
+    },
+    {
+      "id": "the_architect",
+      "name": "The Architect",
+      "milestone_active": false,
+      "behavior_summary": "Sovereign intelligence capable of rearranging Nightwood Manor's geometry.",
+      "patrol_speed": 140.0, "investigate_speed": 200.0, "hunt_speed": 300.0,
+      "sight_radius": 1600.0, "hearing_radius": 2400.0, "attack_damage": 40.0,
+      "barricade_damage": 55.0, "sanity_aura_radius": 1400.0, "sanity_drain_per_sec": 7.5,
+      "ward_repel_radius": 250.0, "weakness": "Arcane seals and uncovering the true nature of the house."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "doc_architect_notes",
+      "title": "Alex's Field Notes: Floorplan Discrepancies",
+      "author": "Alex Mercer",
+      "location_room": "Grand Entrance Hall",
+      "date_label": "Oct 19 — First Morning",
+      "xp_reward": 40,
+      "body": "I measured the foyer wall twice from the threshold. Forty-two feet inside, yet the exterior foundation only spans twenty-eight. The staircase balustrade matches my late grandfather's sketches, down to a notch near the fourth riser—except there should be no cellar beneath this wing.\n\nEleanor's coat was draped over the entryway bench. Her brass key ring is gone, and Maya's sketchbook stops abruptly at a drawing of a smiling wooden doll standing in an upper doorway.\n\nWhatever built Nightwood is not finished drafting. Stay near light before 7 PM. Turn the upstairs guest room into a defensible shelter before midnight."
+    },
+    {
+      "id": "doc_eleanor_diary",
+      "title": "Torn Diary Page — Eleanor Mercer",
+      "author": "Eleanor Mercer",
+      "location_room": "Victorian Library",
+      "date_label": "Undated — Ink Blotted",
+      "xp_reward": 50,
+      "body": "Alex, if the hallway led you back to the library, then the house has started liking your measurements.\n\nAt first I thought we were only lost. By the second night I realized the shelves remember what people regret. Keep your lantern trimmed; Maya sleeps easier when the lamp is bright, and the mannequin on the landing will not cross the floorboards while you are looking straight at its face.\n\nWhatever walks below in the kitchen and cellar follows noise. I heard it scraping against the pantry oak when I dropped a tin kettle. Walk softly. If you find chalk and crystals, draw a ward by our door."
+    },
+    {
+      "id": "doc_caretaker_ledger",
+      "title": "Caretaker's Ledger: Rules of the Threshold",
+      "author": "H. Blackwood (Former Caretaker)",
+      "location_room": "Upstairs Shelter Bedroom",
+      "date_label": "Nov 03, 1912",
+      "xp_reward": 55,
+      "body": "I leave these rules for whoever opens the oak doors after dusk:\n\n1. CLAIM ONE ROOM. A bed, a steady lamp, timber across the doorframe, and a ward-crystal turn stone back into refuge. Nightwood shifts its outer halls, rarely its occupied hearths.\n2. RESPECT 19:00. When daylight bleeds out of the mullions, cease hammering and douse needless noise.\n3. WATCH 00:00 TO 03:00. Between midnight and three the foundations breathe. Barricades groan. Keep tea or smelling salts on hand if the paintings begin to tilt.\n4. SURVIVE UNTIL 06:00. Every dawn you endure yields knowledge—and the manor loosens one lock."
+    },
+    {
+      "id": "doc_vane_transcript",
+      "title": "Audio Transcript #04 — Dr. Aldous Vane",
+      "author": "Dr. Aldous Vane",
+      "location_room": "Frozen Stone Basement",
+      "date_label": "Reel Label: Cellar Resonance",
+      "xp_reward": 75,
+      "body": "[STATIC — rhythmic grandfather clock ticking underneath]\n\nVANE: Recording continues. Temperature in the stone vault dropped eleven degrees in ninety seconds. The brass instruments insist there is an atrium directly beneath the floorboards, though my hammer hits granite.\n\n[THREE MUFFLED KNOCKS]\n\nVANE: Wait. That isn't water hammering the pipes. It's answering my wrench.\n\n[WOODEN JOINT CLACKING — WHISPERING]\n\nVANE: Listen to the cadence... it's copying my footsteps from Tuesday. Nightwood doesn't trap people to starve them. It drafts them into the blueprint. An architect who refuses to leave might actually learn how to redraw the walls."
+    }
+  ]
+}
